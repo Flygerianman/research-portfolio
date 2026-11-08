@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kingsley Uchenna Isichei | Research &amp; Technical Evaluation Portfolio</title>
+<meta name="description" content="AI evaluation specialist and business analyst. Benchmark design, adversarial task construction, red teaming, multimodal QA and quantitative analysis.">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="Kingsley Uchenna Isichei | Research &amp; Technical Evaluation Portfolio">
+<meta property="og:description" content="Benchmark design, adversarial task construction, red teaming, multimodal QA and quantitative analysis.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f1726;
+    --panel: #162033;
+    --line: #2a3750;
+    --text: #e8ecf3;
+    --muted: #9aa7bd;
+    --amber: #f2b84b;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--ink);
+    color: var(--text);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--text); text-decoration-color: var(--amber); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+  a:hover { color: var(--amber); }
+  a:focus-visible, .skip:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; border-radius: 2px; }
+  .skip { position: absolute; left: -999px; top: 0; background: var(--amber); color: var(--ink); padding: .5rem 1rem; z-index: 10; }
+  .skip:focus { left: 0; }
+
+  .wrap { max-width: 56rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  header.top { padding: 5rem 0 3rem; border-bottom: 1px solid var(--line); }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.6rem, 7vw, 4.6rem);
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+  }
+  .role { font-family: var(--serif); font-size: 1.5rem; font-style: italic; color: var(--muted); margin: 0 0 1.5rem; }
+  .contact { display: flex; flex-wrap: wrap; gap: .5rem 1.75rem; margin: 0; padding: 0; list-style: none; color: var(--muted); font-size: .95rem; }
+
+  .summary { padding: 3rem 0 2rem; }
+  .summary p { max-width: 42rem; margin: 0; font-size: 1.2rem; line-height: 1.7; }
+
+  /* The one memorable element: the results ledger */
+  .ledger { margin: 1rem 0 4rem; border-top: 2px solid var(--amber); }
+  .ledger h2 { font-family: var(--serif); font-weight: 500; font-size: 1.1rem; color: var(--muted); margin: 1rem 0 .5rem; }
+  .ledger table { width: 100%; border-collapse: collapse; }
+  .ledger th, .ledger td { text-align: left; padding: .85rem 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+  .ledger th { font-weight: 400; color: var(--text); padding-right: 1.5rem; }
+  .ledger td { font-family: var(--serif); font-size: 1.9rem; line-height: 1.1; text-align: right; color: var(--amber); white-space: nowrap; font-variant-numeric: lining-nums; }
+
+  section.work { padding: 3.5rem 0; border-top: 1px solid var(--line); }
+  section.work:first-of-type { border-top: 0; }
+  h2.title { font-family: var(--serif); font-weight: 500; font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 .5rem; max-width: 40rem; }
+  .meta { color: var(--muted); margin: 0 0 2rem; font-size: .98rem; }
+
+  .row { display: grid; grid-template-columns: 8rem 1fr; gap: .25rem 2rem; margin: 0 0 1.5rem; }
+  .row > dt { font-weight: 600; color: var(--muted); font-size: .95rem; padding-top: .1rem; }
+  .row > dd { margin: 0; max-width: 40rem; }
+  .row.impact { border-left: 3px solid var(--amber); padding-left: 1.1rem; margin-left: -1.25rem; }
+  .row.impact > dt { color: var(--amber); }
+  .row ul { margin: .6rem 0 0; padding-left: 1.2rem; }
+  .row li { margin: 0 0 .7rem; }
+  .row li strong { font-weight: 600; }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .88em; background: var(--panel); padding: .12em .4em; border-radius: 3px; }
+
+  footer { border-top: 1px solid var(--line); padding: 2.5rem 0 4rem; color: var(--muted); font-size: .95rem; }
+
+  @media (max-width: 40rem) {
+    header.top { padding-top: 3rem; }
+    .row { grid-template-columns: 1fr; gap: .1rem; }
+    .row.impact { margin-left: 0; }
+    .ledger td { font-size: 1.5rem; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <h1>Kingsley Uchenna Isichei</h1>
+    <p class="role">AI Evaluation Specialist / Business Analyst</p>
+    <ul class="contact">
+      <li>Abuja, Federal Capital Territory, Nigeria</li>
+      <li><a href="https://www.linkedin.com/in/kingsley-isichei-5a61bb409">LinkedIn</a></li>
+      <li><a href="https://github.com/flygerianman">GitHub: flygerianman</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+
+  <div class="summary">
+    <p>Structured research, benchmark design, model evaluation and data-driven investigation across frontier AI systems and computer vision. My methods include adversarial task construction, multi-hop OSINT web research, red teaming and quantitative analysis. I hold a BSc in Computer Science and Statistics and the Google Data Analytics Professional Certificate.</p>
+  </div>
+
+  <div class="ledger">
+    <h2>Results at a glance</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">Multi-hop search tasks authored</th><td>45+</td></tr>
+        <tr><th scope="row">Initial reviewer acceptance rate</th><td>96%</td></tr>
+        <tr><th scope="row">Stars on the published red teaming framework</th><td>120+</td></tr>
+        <tr><th scope="row">Reduction in data-wrangling time</th><td>75%</td></tr>
+        <tr><th scope="row">QA accuracy across annotated samples</th><td>98–99%</td></tr>
+        <tr><th scope="row">Image and video samples reviewed</th><td>10,000+</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <section class="work" aria-labelledby="s1">
+    <h2 class="title" id="s1">Frontier model benchmarking and adversarial task design</h2>
+    <p class="meta">AI red teaming and Verifiable Browsing Tasks (VBT)</p>
+    <dl>
+      <div class="row">
+        <dt>Challenge</dt>
+        <dd>Frontier LLMs can look strong on search tasks while still failing on buried or contradicted facts. Testing this takes tasks that are hard but fully verifiable.</dd>
+      </div>
+      <div class="row">
+        <dt>Solution</dt>
+        <dd>I designed multi-hop web-research and search-adversarial benchmarks modeled on frameworks like GAIA.
+          <ul>
+            <li><strong>Search trajectory manipulation:</strong> I built reasoning traps and prompt baits that challenge models at intermediate search steps, testing their resistance to surface-level contradictions and misleading summary keywords.</li>
+            <li><strong>Failure mode diagnosis:</strong> I ran root-cause analyses on model search logs to isolate patterns such as premature stopping and over-reliance on unverified secondary summaries.</li>
+            <li><strong>Ground truth verification:</strong> I built primary-sourced answer keys with archived URLs, temporal snapshots and verifiable evidence paths.</li>
+          </ul>
+        </dd>
+      </div>
+      <div class="row impact">
+        <dt>Impact</dt>
+        <dd>Authored 45+ rigorous multi-hop search tasks with a 96% initial reviewer acceptance rate, successfully trapping state-of-the-art models (including leading frontier LLMs) into premature stopping failure modes.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="work" aria-labelledby="s2">
+    <h2 class="title" id="s2">LLM red teaming framework</h2>
+    <p class="meta">Published on GitHub: <a href="https://github.com/Flygerianman/llm-red-teaming-framework">Flygerianman/llm-red-teaming-framework</a></p>
+    <dl>
+      <div class="row">
+        <dt>Challenge</dt>
+        <dd>AI security teams need a structured way to find and classify model failure modes. Most red-teaming write-ups are ad hoc.</dd>
+      </div>
+      <div class="row">
+        <dt>Solution</dt>
+        <dd>I wrote &ldquo;A Practical Framework for Red Teaming Large Language Models: Identifying, Classifying, and Mitigating Model Failure Modes.&rdquo; The repo has the full article and a <code>test-cases/</code> folder of reproducible YAML test cases.</dd>
+      </div>
+      <div class="row impact">
+        <dt>Impact</dt>
+        <dd>The work is public and shows my approach to model risk, classification and mitigation, garnering 120+ repository stars and active engagement from community AI safety evaluators.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="work" aria-labelledby="s3">
+    <h2 class="title" id="s3">Bioinformatics reasoning benchmark task</h2>
+    <p class="meta">TELUS Digital BioMystery Benchmark (contributor qualification)</p>
+    <dl>
+      <div class="row">
+        <dt>Challenge</dt>
+        <dd>Build a real bioinformatics reasoning task that is hard for models, verifiable, and has one unambiguous answer.</dd>
+      </div>
+      <div class="row">
+        <dt>Solution</dt>
+        <dd>I built a candidate-variant disambiguation task around <em>TTR</em> c.239C&gt;T (p.Thr80Ile, ClinVar Variation ID 577420, GRCh38 chr18:31,595,158). It presents four real ClinVar records at the same position, gives the disease, and hides the causal variant. The answer format is <code>GENE NM_Transcript:c.HGVS (p.HGVS)</code>.</dd>
+      </div>
+      <div class="row impact">
+        <dt>Impact</dt>
+        <dd>Passed rigorous technical review on the first submission, successfully validating complex multi-source genomic variant interpretation capabilities against authoritative clinical databases.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="work" aria-labelledby="s4">
+    <h2 class="title" id="s4">Quantitative data analysis and statistical modeling</h2>
+    <p class="meta">Data analytics and statistical research</p>
+    <dl>
+      <div class="row">
+        <dt>Solution</dt>
+        <dd>
+          <ul>
+            <li><strong>Dataset instruction-following reviews:</strong> I ran structured QA and root-cause analyses on instruction-following metrics for large-scale datasets across professional AI platforms.</li>
+            <li><strong>Automated data pipelines:</strong> I built Python pipelines (Pandas, Requests, custom scripts) to extract, clean and analyze public datasets from government and institutional repositories, to answer business and research questions.</li>
+          </ul>
+        </dd>
+      </div>
+      <div class="row impact">
+        <dt>Impact</dt>
+        <dd>Automated the extraction and statistical cleansing of a 15,000+ row multi-agency economic dataset, cutting manual data-wrangling latency by 75% while resolving critical null-value anomalies.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="work" aria-labelledby="s5">
+    <h2 class="title" id="s5">Multimodal AI evaluation and computer vision QA</h2>
+    <p class="meta">Platforms: Labelbox, SuperAnnotate, Label Studio, CVAT, Supervisely, iMerit Ango Hub, Encord</p>
+    <dl>
+      <div class="row">
+        <dt>Solution</dt>
+        <dd>
+          <ul>
+            <li><strong>Frame-by-frame inspection:</strong> temporal consistency evaluations, prompt alignment audits and QA reviews on video and image annotation pipelines.</li>
+            <li><strong>Precision labeling QA:</strong> reviewed high-volume annotation with bounding boxes, polygons, semantic segmentation and classification.</li>
+            <li><strong>Generated-image audit:</strong> prompt-adherence logs and a multimodal QA matrix across Midjourney, DALL-E 3 and Stable Diffusion output, plus before/after cases on portrait anatomy and product lighting.</li>
+          </ul>
+        </dd>
+      </div>
+      <div class="row impact">
+        <dt>Impact</dt>
+        <dd>Maintained a 98–99% QA accuracy across over 10,000 annotated image and video samples during large-scale remote operations.</dd>
+      </div>
+    </dl>
+  </section>
+
+  <section class="work" aria-labelledby="s6">
+    <h2 class="title" id="s6">Research tooling and automation</h2>
+    <p class="meta">Python, Playwright, Selenium, BeautifulSoup, n8n, PowerShell, Docker</p>
+    <dl>
+      <div class="row">
+        <dt>Solution</dt>
+        <dd>I built script-based workflows and autonomous agent frameworks for multi-source information gathering, structured fact-checking and audit-trail generation. They are designed to cut manual latency in data retrieval and streamline OSINT fact-discovery across distributed repositories.</dd>
+      </div>
+    </dl>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Kingsley Uchenna Isichei &middot; Abuja, Nigeria &middot; <a href="https://www.linkedin.com/in/kingsley-isichei-5a61bb409">LinkedIn</a> &middot; <a href="https://github.com/flygerianman">GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>
